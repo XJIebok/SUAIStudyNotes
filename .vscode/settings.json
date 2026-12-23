@@ -1,0 +1,29 @@
+{
+    "cSpell.ignoreWords": [
+        "MYDB",
+        "MYFG",
+        "RAISERROR",
+        "Sybase",
+        "filegroup",
+        "filespace",
+        "fillfactor",
+        "fname",
+        "forcescan",
+        "forceseek",
+        "lname",
+        "memopt",
+        "mylog",
+        "noncl",
+        "nonclustered",
+        "pname",
+        "showplan",
+        "tranchained",
+        "trancount",
+        "transtate",
+        "varbinary",
+        "студ"
+    ],
+    "cSpell.words": [
+        "ГУАП"
+    ]
+}
